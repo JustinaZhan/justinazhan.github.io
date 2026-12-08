@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25324c">
+  <meta name="description" content="Jiaxin Zhan, Ph.D. student in Mathematics at Hunan University. Research interests and publications.">
+  <title>Jiaxin Zhan | Hunan University</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="publications.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Jiaxin Zhan","jobTitle":"Ph.D. Student in Mathematics","affiliation":{"@type":"CollegeOrUniversity","name":"Hunan University"},"email":"mailto:zhanjx0725@163.com","knowsAbout":["Granular computing","Machine learning","Large-scale group decision-making"]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="mobile-header">
+    <a href="#about"><img src="jiaxin-zhan.jpg" width="28" height="28" alt="">Jiaxin Zhan</a>
+    <button id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </header>
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="sidebar" id="sidebar" aria-label="Profile and navigation">
+    <div class="profile">
+      <a href="#about" aria-label="Jiaxin Zhan, home"><img class="portrait" src="jiaxin-zhan.jpg" alt="Jiaxin Zhan" width="128" height="128"></a>
+      <p class="profile-name">Jiaxin Zhan</p>
+      <p>Ph.D. Student in Mathematics</p>
+      <p>Hunan University</p>
+    </div>
+    <nav class="section-nav" aria-label="Main navigation">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Research Projects</a>
+      <a href="#activities">Honors</a>
+    </nav>
+    <div class="sidebar-contact">
+      <a href="mailto:zhanjx0725@163.com">zhanjx0725@163.com</a>
+      <a href="mailto:zhanjiaxin@hnu.edu.cn">zhanjiaxin@hnu.edu.cn</a>
+      <a href="mailto:1150475942@qq.com">1150475942@qq.com</a>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <section class="about" id="about" aria-labelledby="about-title" tabindex="-1">
+      <h1 id="about-title">Jiaxin Zhan</h1>
+      <p>I am a Ph.D. student in Mathematics at Hunan University, advised by <a href="https://hnu-mingjiecai.github.io/" target="_blank" rel="noopener noreferrer">Prof. Mingjie Cai</a>.</p>
+      <p id="research"><strong>Research interests:</strong> granular computing, machine learning, and large-scale group decision-making.</p>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title" tabindex="-1">
+      <div class="section-heading">
+        <h2 id="publications-title">Publications</h2>
+        <button class="text-button" id="export-all" type="button">Export BibTeX</button>
+      </div>
+      <div class="publication-tools">
+        <div id="year-filters" class="filter-group" role="group" aria-label="Filter by year"></div>
+        <input id="publication-search" type="search" placeholder="Search publications" aria-label="Search title, author, journal, or DOI">
+      </div>
+      <label class="first-author-filter"><input type="checkbox" id="first-author-only"> First author only</label>
+      <span class="sr-only" id="result-count" role="status"></span>
+      <div id="publication-list"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p>No publications match your search.</p>
+        <button class="text-button" id="reset-filters" type="button">Reset filters</button>
+      </div>
+      <noscript>Enable JavaScript to view and search the publication list.</noscript>
+    </section>
+
+    <section id="education" aria-labelledby="education-title" tabindex="-1">
+      <h2 id="education-title">Education</h2>
+      <ul class="detail-list">
+        <li><span class="date">2023–2027 (expected)</span><div><strong>Hunan University</strong><p>Ph.D. studies in Mathematics</p></div></li>
+        <li><span class="date">2022–2023</span><div><strong>The Hong Kong University of Science and Technology</strong><p>Master’s studies in Financial Technology</p></div></li>
+        <li><span class="date">2019–2022</span><div><strong>The University of Manchester</strong><p>Undergraduate studies in Mathematics and Finance</p></div></li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title" tabindex="-1">
+      <h2 id="projects-title">Research Projects</h2>
+      <ul class="detail-list">
+        <li><span class="date">2025–2026</span><div><strong>Group consensus in social networks for large-scale decision-making</strong><p>Project lead · Hunan Provincial Postgraduate Research Innovation Project (LXBZZ2024025)</p></div></li>
+        <li><span class="date">2025–2028</span><div><strong>Unsupervised learning and granular deep learning</strong><p>Research team · National Natural Science Foundation of China (12471431)</p></div></li>
+        <li><span class="date">2025–2028</span><div><strong>Granular relation-driven label distribution learning</strong><p>Research team · Chongqing Natural Science Foundation (CSTB2025NSCQ-GPX0440)</p></div></li>
+      </ul>
+    </section>
+
+    <section id="activities" aria-labelledby="activities-title" tabindex="-1">
+      <h2 id="activities-title">Honors</h2>
+      <ul class="detail-list">
+        <li><span class="date">2026</span><div><strong>National Scholarship for Doctoral Students</strong><p>Hunan University</p></div></li>
+      </ul>
+    </section>
+
+    <footer>© 2026 Jiaxin Zhan</footer>
+  </main>
+
+  <dialog id="citation-dialog" aria-labelledby="citation-title">
+    <div class="section-heading">
+      <h2 id="citation-title">BibTeX</h2>
+      <form method="dialog"><button class="text-button" aria-label="Close citation">Close</button></form>
+    </div>
+    <p id="citation-paper-title"></p>
+    <textarea id="citation-text" aria-label="BibTeX citation" readonly spellcheck="false"></textarea>
+    <div class="dialog-actions">
+      <span id="copy-status" role="status"></span>
+      <button id="download-citation" type="button">Download .bib</button>
+      <button id="copy-citation" type="button">Copy citation</button>
+    </div>
+  </dialog>
+</body>
+</html>

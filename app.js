@@ -11,7 +11,7 @@ const copyStatus = find('#copy-status');
 const sidebar = find('#sidebar');
 const menuToggle = find('#menu-toggle');
 const scrim = find('#scrim');
-const desktop = window.matchMedia('(min-width: 761px)');
+const narrowViewport = window.matchMedia('(max-width: 760px)');
 const navLinks = [...document.querySelectorAll('.section-nav a')];
 
 let selectedYear = 'all';
@@ -177,7 +177,7 @@ scrim.addEventListener('click', () => {
 });
 for (const link of sidebar.querySelectorAll('a')) {
   link.addEventListener('click', () => {
-    if (desktop.matches) return;
+    if (!narrowViewport.matches) return;
     setMenu(false);
     if (link.hash) find(link.hash)?.focus({ preventScroll: true });
   });
@@ -188,8 +188,8 @@ document.addEventListener('keydown', event => {
     menuToggle.focus();
   }
 });
-desktop.addEventListener('change', event => {
-  if (event.matches) setMenu(false);
+narrowViewport.addEventListener('change', event => {
+  if (!event.matches) setMenu(false);
 });
 window.addEventListener('hashchange', updateNavigation);
 
